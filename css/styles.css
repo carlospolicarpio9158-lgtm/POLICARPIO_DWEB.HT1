@@ -1,0 +1,136 @@
+@import url("https://fonts.googleapis.com/css?family=Playfair+Display:900|Raleway:500,700");
+
+html, body {
+  height: 100%;
+}
+
+body {
+  font-family: "Raleway", sans-serif;
+  background-color: rgb(83, 31, 0);
+  color: #f08229;
+  margin: 0px;
+  background-image: url("../img/bread.png");
+  background-size: 245px 380px;
+  background-position: right top;
+  background-repeat: repeat-y;
+}
+
+h1 {
+  font-family: "Playfair Display", serif;
+  padding: 10px 20px 12px 20px;
+  margin: 0px;
+  color: #fcba63;
+}
+
+h2 {
+  font-weight: 700;
+  font-size: 2em;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  padding: 20px;
+  margin: 0px;
+}
+
+.bati {
+  font-style: italic;
+}
+p {
+  padding: 6px 20px 6px 20px;
+  margin: 0px;
+}
+
+table {
+  background-color: #020202;
+  margin: 10px;
+  padding: 5px;
+  border: 2px solid #ffffff;
+  border-spacing: 0px;
+}
+  
+.foot {
+ color: #000000;
+ text-align: center;
+ font-style: italic;
+ text-decoration: underline;
+}
+
+th {
+  text-transform: uppercase;
+  text-align: left;
+  font-size: 0.75em;
+  letter-spacing: 0.2em;
+  padding: 5px 10px;
+  background-color: rgb(90, 62, 0);
+  color: #ff9900;
+
+}
+  
+td {
+  padding: 5px 10px;
+}
+
+a {
+  color: #ffd000;
+  letter-spacing: 1px;
+  font-weight: 600;
+  font-style: bold;
+  text-decoration-color: #ff003c;
+  text-decoration: underline;
+}
+
+nav {
+  padding: 0.5em;
+  background-color: #be7119;
+  text-align: center;
+}
+
+nav a {
+  text-transform: uppercase;
+  padding: .5em;
+}
+nav a:hover {
+  color: #fff;
+}
+ 
+.button {
+  background-color: #fbccbf;
+  color: #850825;
+  border-color: #fbccbf;
+  border-radius: 300px;
+  -webkit-transition: .3s background-color linear;
+  -moz-transition: .3s background-color linear;
+  -o-transition: .3s background-color linear;
+  transition: .3s background-color linear;
+  display: inline-block;
+  padding: 10px 20px;
+  margin-top: 10px;
+  font-weight: 600;
+  font-style: normal;
+  letter-spacing: 1px;
+  text-align: center;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+.button:hover {
+  background-color: #fcba63;
+  border-radius: 300px;
+  -webkit-transition: .1s background-color linear;
+  -moz-transition: .1s background-color linear;
+  -o-transition: .1s background-color linear;
+  transition: .1s background-color linear;
+  color: #850825;
+}
+  
+.offer {
+  text-transform: uppercase;  
+}
+
+footer {
+  background-color: #be7119;
+  padding: 10px;
+  width: 100%;
+
+  position: fixed;
+  bottom: 0;
+}
